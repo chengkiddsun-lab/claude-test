@@ -1,0 +1,9 @@
+Grocery List:
+- Milk
+- Eggs
+- Bread
+- Butter
+- Apples
+- Chicken breast
+- Rice
+- Olive oil
